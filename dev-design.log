@@ -1,0 +1,32 @@
+   ▲ Next.js 15.5.15
+   - Local:        http://localhost:3000
+   - Network:      http://10.5.0.2:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.2s
+ ○ Compiling / ...
+ ✓ Compiled / in 2.4s (605 modules)
+ GET / 200 in 2877ms
+ ○ Compiling /performances ...
+ ✓ Compiled /performances in 1004ms (626 modules)
+ GET /seance 200 in 1419ms
+ GET /performances 200 in 1365ms
+ GET / 200 in 1377ms
+ GET / 200 in 59ms
+ ✓ Compiled /programme in 406ms (634 modules)
+ GET /programme 200 in 517ms
+ GET /seance 200 in 38ms
+ GET /performances 200 in 38ms
+ ✓ Compiled /historique in 490ms (642 modules)
+ GET /historique 200 in 571ms
+ ✓ Compiled /parametres in 409ms (650 modules)
+ GET /parametres 200 in 501ms
+ GET /parametres 200 in 181ms
+ GET / 200 in 38ms
+ GET / 200 in 54ms
+ GET /seance 200 in 42ms
+ GET / 200 in 28ms
+ GET /programme 200 in 38ms
+ GET /programme 200 in 67ms
+ GET / 200 in 32ms
+ GET / 200 in 69ms

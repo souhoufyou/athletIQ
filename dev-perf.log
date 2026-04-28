@@ -1,0 +1,55 @@
+   ▲ Next.js 15.5.15
+   - Local:        http://localhost:3000
+   - Network:      http://10.5.0.2:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.3s
+ ○ Compiling /programme ...
+ ✓ Compiled /programme in 3.8s (620 modules)
+ GET /programme 200 in 4282ms
+ ○ Compiling /performances ...
+ ✓ Compiled /performances in 743ms (628 modules)
+ GET /performances 200 in 1018ms
+ ○ Compiling /seance ...
+ ✓ Compiled /seance in 572ms (626 modules)
+ GET /seance 200 in 729ms
+ GET /seance 200 in 73ms
+ GET /performances 200 in 106ms
+ GET /programme 200 in 193ms
+ ○ Compiling / ...
+ ✓ Compiled / in 516ms (613 modules)
+ GET / 200 in 763ms
+ ✓ Compiled /programme in 124ms (380 modules)
+ GET /programme 200 in 239ms
+ ✓ Compiled /seance in 110ms (388 modules)
+ GET /seance 200 in 186ms
+ ✓ Compiled /performances in 159ms (394 modules)
+ GET /performances 200 in 252ms
+ ✓ Compiled /parametres in 453ms (642 modules)
+ GET /parametres 200 in 563ms
+ GET / 200 in 37ms
+ ✓ Compiled in 403ms (256 modules)
+ GET / 200 in 38ms
+ ✓ Compiled in 590ms (656 modules)
+ GET /performances 200 in 146ms
+ ✓ Compiled in 404ms (648 modules)
+ GET /performances 200 in 131ms
+ ✓ Compiled in 626ms (648 modules)
+ GET /performances 200 in 95ms
+ ✓ Compiled in 551ms (648 modules)
+ GET /performances 200 in 81ms
+ ✓ Compiled in 470ms (648 modules)
+ GET /performances 200 in 76ms
+ ✓ Compiled in 417ms (648 modules)
+ GET /performances 200 in 72ms
+ ✓ Compiled in 347ms (648 modules)
+ GET /performances 200 in 72ms
+ ✓ Compiled in 529ms (648 modules)
+ GET /performances 200 in 84ms
+ ✓ Compiled in 451ms (648 modules)
+ GET /performances 200 in 88ms
+ ✓ Compiled in 726ms (648 modules)
+ GET /performances 200 in 75ms
+ ✓ Compiled in 396ms (648 modules)
+ GET /performances 200 in 68ms
+[?25h

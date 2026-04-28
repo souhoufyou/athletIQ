@@ -1,0 +1,14 @@
+
+> coach-adaptatif@0.1.0 dev
+> %NODE% ./node_modules/next/dist/bin/next dev -p 3003
+
+   ▲ Next.js 15.5.15
+   - Local:        http://localhost:3003
+   - Network:      http://10.5.0.2:3003
+
+ ✓ Starting...
+ ✓ Ready in 2.5s
+ ○ Compiling /api/coach ...
+ ✓ Compiled /api/coach in 1955ms (297 modules)
+ POST /api/coach 200 in 2176ms
+[?25h

@@ -1,0 +1,18 @@
+invalid-test-key : Le terme ®invalid-test-key¯ n'est pas reconnu comme nom d'applet de commande, fonction, fichier de 
+script ou programme ex‚cutable. V‚rifiez l'orthographe du nom, ou si un chemin d'accŠs existe, v‚rifiez que le chemin 
+d'accŠs est correct et r‚essayez.
+Au caractŠre Ligne:1 : 21
++ $env:OPENAI_API_KEY=invalid-test-key; $env:OPENAI_MODEL=gpt-5.2; & C: ...
++                     ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (invalid-test-key:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+gpt-5.2 : Le terme ®gpt-5.2¯ n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou 
+programme ex‚cutable. V‚rifiez l'orthographe du nom, ou si un chemin d'accŠs existe, v‚rifiez que le chemin d'accŠs 
+est correct et r‚essayez.
+Au caractŠre Ligne:1 : 57
++ ... nv:OPENAI_API_KEY=invalid-test-key; $env:OPENAI_MODEL=gpt-5.2; & C:\U ...
++                                                           ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (gpt-5.2:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 

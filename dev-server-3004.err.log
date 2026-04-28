@@ -1,0 +1,10 @@
+Coach AI failed Error: OpenAI API error 401
+    at callOpenAi (app\api\coach\route.ts:133:11)
+    at async POST (app\api\coach\route.ts:66:24)
+  131 |
+  132 |   if (!response.ok) {
+> 133 |     throw new Error(`OpenAI API error ${response.status}`);
+      |           ^
+  134 |   }
+  135 |
+  136 |   const data = (await response.json()) as { output_text?: string; output?: Array<unknown> };

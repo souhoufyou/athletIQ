@@ -1,0 +1,24 @@
+   ▲ Next.js 15.5.15
+   - Local:        http://localhost:3000
+   - Network:      http://10.5.0.2:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.3s
+ ○ Compiling /seance ...
+ ✓ Compiled /seance in 3.9s (624 modules)
+ GET /seance 200 in 4368ms
+ GET /seance 200 in 64ms
+ ✓ Compiled in 232ms (248 modules)
+ ✓ Compiled in 296ms (248 modules)
+ ✓ Compiled in 334ms (248 modules)
+ ✓ Compiled in 195ms (248 modules)
+ ✓ Compiled in 141ms (248 modules)
+ ✓ Compiled in 184ms (248 modules)
+ ✓ Compiled in 237ms (248 modules)
+ ✓ Compiled in 195ms (248 modules)
+ ○ Compiling /seance ...
+ ✓ Compiled /seance in 1107ms (376 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 3s (956 modules)
+ GET /seance 500 in 7168ms
+[?25h

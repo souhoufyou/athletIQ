@@ -1,0 +1,14 @@
+
+> coach-adaptatif@0.1.0 dev
+> %NODE% ./node_modules/next/dist/bin/next dev -p 3002
+
+   ▲ Next.js 15.5.15
+   - Local:        http://localhost:3002
+   - Network:      http://10.5.0.2:3002
+
+ ✓ Starting...
+ ✓ Ready in 2.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 2.9s (608 modules)
+ GET / 200 in 3533ms
+[?25h
